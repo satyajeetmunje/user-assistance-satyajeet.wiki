@@ -1,6 +1,6 @@
 # Overview
 
-Granny calculated bill using calculator
+Granny calculates bill, using calculator
 
 ## Steps To Follow :
 
@@ -10,7 +10,7 @@ Granny calculated bill using calculator
 4. Press 2 for one sandwich
 5. Press "=" for total bill 
 
-Granny must get Coffee and Sandwich
+Granny gets Coffee and Sandwich
 
 ![Granny's Coffee and Sandwich ](https://github.com/satyajeetmunje/user-assistance-satyajeet/blob/main/vegetarian-dish-paneer-veg-sandwich-with-coffee-F3FD7B.jpg)
 
