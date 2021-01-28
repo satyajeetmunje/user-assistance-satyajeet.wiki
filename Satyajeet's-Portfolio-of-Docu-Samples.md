@@ -6,5 +6,3 @@ This is my first Wiki Document
 --- |--- |---|---|
 
 ![This is a new bird](https://github.com/satyajeetmunje/user-assistance-satyajeet/blob/main/bird.jpg)
-
-[satyajeet.munje@yahoo.com](mailtosatyajeet.munje@yahoo.com)
