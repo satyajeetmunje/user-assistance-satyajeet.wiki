@@ -12,5 +12,7 @@ Granny calculated bill using calculator
 
 Granny must get Coffee and Sandwich
 
+![Granny's Coffee and Sandwich ](https://github.com/satyajeetmunje/user-assistance-satyajeet/blob/main/vegetarian-dish-paneer-veg-sandwich-with-coffee-F3FD7B.jpg)
+
 
   
