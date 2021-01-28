@@ -1,7 +1,7 @@
 Table of Content
 
-1. [First Document](My-First-Document-Title)
-2. [Sub Title](Sub-Title)
+1. [First Document](#My-First-Document-Title)
+2. [Sub Title](##Sub-Title)
 
 # My First Document Title
 ## Sub Title
