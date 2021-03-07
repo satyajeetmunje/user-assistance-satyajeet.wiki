@@ -12,10 +12,10 @@ To navigate to Main menu screen, follow below steps :
 
 ### Navigate to Main Menu:
 
-1.Insert your Debit/Credit card
-2.Select language of your preference
-3.Enter your four digits valid pin 
-4.Press **Enter**
+1. Insert your Debit/Credit card
+2. Select language of your preference
+3. Enter your four digits valid pin 
+4. Press **Enter**
 
 ### A) Fast cash 
 Fast Cash enables you to withdraw an amount that you consistently withdraw from your primary account. If you are frequently withdrawing the same amount, this feature helps you.
