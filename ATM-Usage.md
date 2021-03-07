@@ -10,12 +10,14 @@
 There are two ways to Withdraw money from XYZ ATM, **Fast cash transaction and Other Amount transaction**. To perform both transactions, you need to navigate to Main Menu screen
 To navigate to Main menu screen, follow below steps :
 
-### Navigate to Main Menu:
+#### Navigate to Main Menu:
 
 1. Insert your Debit/Credit card
 2. Select language of your preference
 3. Enter your four digits valid pin 
 4. Press **Enter**
+
+## Description
 
 ### A) Fast cash transaction
 Fast Cash enables you to withdraw an amount that you consistently withdraw from your primary account. If you are frequently withdrawing the same amount, this feature helps you.
