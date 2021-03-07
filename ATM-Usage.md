@@ -7,7 +7,7 @@
 
 ## Overview
 
-There are two ways to Withdraw money from XYZ ATM,**Fast cash transaction_ and _Other Amount transaction**. To perform both transactions, you need to navigate to Main Menu screen
+There are two ways to Withdraw money from XYZ ATM, **Fast cash transaction and Other Amount transaction**. To perform both transactions, you need to navigate to Main Menu screen
 To navigate to Main menu screen, follow below steps :
 
 ### Navigate to Main Menu:
