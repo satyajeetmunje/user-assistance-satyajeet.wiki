@@ -31,7 +31,7 @@ Steps to perform Fast Cash transaction :
 Example : After **Withdraw** is selected on Main Menu, click $500. Collect $500 cash amount from ATM
 
 ### B) Other Amount transaction
-You can enter the specific amount of funds you choose to remove from your account.
+You can enter the specific amount of funds to Withdraw
 
 Steps to perform Other Amount transaction :
 1. [Navigate to Main Menu](#Navigate-to-Main-Menu)
